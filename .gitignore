@@ -15,3 +15,5 @@ credentials.json
 *token*.json
 *.pem
 *.key
+demo_data/
+*.disk
